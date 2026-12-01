@@ -1,0 +1,3 @@
+bond_code,market,par_value,coupon_type,interest_type,coupon_rate,frequency,carry_date,maturity_date,day_count,ytm,trade_date
+240006.IB,IB,100,CouponBear,Fixed,0.0228,1,2024-03-25,2031-03-25,ActAct,0.02115,2024-08-12
+240007.IB,IB,100,CouponBear,Fixed,0.0250,2,2024-04-10,2032-04-10,ActAct,0.02200,2024-08-12

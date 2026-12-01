@@ -1,0 +1,12 @@
+[
+  {
+    "bond_code": "240006.IB",
+    "remain_year": 6.517808219178082,
+    "is_deliverable": true
+  },
+  {
+    "bond_code": "250001.IB",
+    "remain_year": 3.3123287671232875,
+    "is_deliverable": false
+  }
+]

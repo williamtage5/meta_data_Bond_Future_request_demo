@@ -1,0 +1,12 @@
+# Copy to config.local.yaml (ignored by Git) or use the DDB_* environment variables.
+database_path: database/reference_data.sqlite3
+lookback_days: 31
+metadata_start_date: 2020-01-01
+ddb:
+  host: ""                 # DDB_HOST
+  port: 0                   # DDB_PORT
+  username: ""             # DDB_USERNAME
+  password: ""             # DDB_PASSWORD
+  proxy_host: 127.0.0.1     # must remain loopback
+  proxy_port: 1080
+  connect_timeout_seconds: 10

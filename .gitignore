@@ -1,0 +1,22 @@
+database/*.sqlite3
+database/*.sqlite3-*
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+config.local.yaml
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.vscode/
+
+# Local workspaces and internal query references.
+/util/DDB_Alohomora/
+/util/ddb中数据调取schema/

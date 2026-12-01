@@ -1,0 +1,6 @@
+{
+  "bond_code": "240006.IB", "market": "IB", "par_value": 100.0,
+  "coupon_type": "CouponBear", "interest_type": "Fixed", "coupon_rate": 0.0228,
+  "frequency": 1, "carry_date": "2024-03-25", "maturity_date": "2031-03-25",
+  "day_count": "ActAct", "issue_price": null
+}

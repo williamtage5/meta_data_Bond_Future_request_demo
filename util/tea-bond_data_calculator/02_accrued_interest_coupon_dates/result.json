@@ -1,0 +1,10 @@
+{
+  "accrued_interest": 1.9676712328767125,
+  "previous_coupon_date": "2024-03-25",
+  "next_coupon_date": "2025-03-25",
+  "coupon_per_period": 2.2800000000000002,
+  "remain_coupon_count": 7,
+  "coupon_dates_until": [
+    "2025-03-25"
+  ]
+}
